@@ -1,15 +1,23 @@
 Welcome to the nest-desktop wiki!
 
-### Planned
-
-* Elephant Integration
-* NESTML Support
-
 ### Roadmap
 
+v3.0
+* Vue + Vuetify
+
+v3.1
 * Insite Integration (v3.1)
 
-* CopyModel Feature (v3.1) 
-* Panel Concept (v3.2)
-* Model Editor (v3.2)
-* Factors/Variable Feature for network models (v3.2)
+v3.2
+* CopyModel Feature
+* Model Editor
+* Synapse models
+* Weight recorder
+* Compartmental neuron model
+
+v3.3
+* Activity Chart Panels
+* Factors/Variable Feature for network models
+* Elephant Integration
+* NESTML Integration
+
