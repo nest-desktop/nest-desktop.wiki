@@ -1,6 +1,3 @@
-### Roadmap
-
-
 ##### v3.3
 * [ ] Elephant Integration
 * [ ] Factors/Variable Feature for parameters
